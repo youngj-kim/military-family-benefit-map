@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-15T14:59:07.743Z",
-  "matched": 0,
-  "review": 2,
+  "checkedAt": "2026-12-02T00:53:05.225Z",
+  "matched": 1,
+  "review": 1,
   "excluded": 16,
   "results": [
     {
@@ -28,7 +28,7 @@
     {
       "id": "2375",
       "name": "남양주시 주민자치센터",
-      "originalAddress": "",
+      "originalAddress": "경기도양주시부흥로 1533(남방동)",
       "status": "excluded",
       "reason": "지역 전체 주민센터를 포괄하는 항목 — 개별 지점 임의 선택 안 함"
     },
@@ -63,7 +63,7 @@
     {
       "id": "2355",
       "name": "양주시 주민자치센터",
-      "originalAddress": "",
+      "originalAddress": "경기도양주시부흥로 1533(남방동)",
       "status": "excluded",
       "reason": "지역 전체 주민센터를 포괄하는 항목 — 개별 지점 임의 선택 안 함"
     },
@@ -82,25 +82,31 @@
       "reason": "검색 결과가 많아 유일한 시설인지 확인 불가"
     },
     {
-      "id": "2852",
-      "name": "인제군 주민자치센터",
-      "originalAddress": "",
-      "status": "excluded",
-      "reason": "지역 전체 주민센터를 포괄하는 항목 — 개별 지점 임의 선택 안 함"
-    },
-    {
-      "id": "3531",
-      "name": "인천광역시 동구 보건소",
-      "originalAddress": "",
-      "status": "review",
-      "reason": "시설명·지역 완전 일치 결과 없음"
-    },
-    {
       "id": "2308",
       "name": "인천광역시 미추홀구 주민자치센터",
       "originalAddress": "",
       "status": "excluded",
       "reason": "지역 전체 주민센터를 포괄하는 항목 — 개별 지점 임의 선택 안 함"
+    },
+    {
+      "id": "4434",
+      "name": "인천광역시 부평구 주민자치센터",
+      "originalAddress": "",
+      "status": "excluded",
+      "reason": "지역 전체 주민센터를 포괄하는 항목 — 개별 지점 임의 선택 안 함"
+    },
+    {
+      "id": "4420",
+      "name": "인천광역시 제물포구 보건소",
+      "originalAddress": "",
+      "status": "matched",
+      "lat": 37.47713347902816,
+      "lng": 126.62867102520414,
+      "address": "인천 제물포구 참외전로72번길 21",
+      "placeName": "인천광역시 제물포구보건소",
+      "placeId": "21659457",
+      "placeUrl": "https://place.map.kakao.com/21659457",
+      "method": "kakao-keyword-exact-public-facility"
     },
     {
       "id": "3738",
